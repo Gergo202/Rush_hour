@@ -223,7 +223,7 @@ public class Board {
 
             for (int i = 0; i < vehicle.length; i++) {
                 int row = vehicle.row - 1 + (vehicle.horizontal ? 0 : i);
-                int column = vehicle.column - 1 + (vehicle.horizontal ? 0 : i);
+                int column = vehicle.column - 1 + (vehicle.horizontal ? i : 0);
 
                 if (row >= 0 && row < DEFAULT_ROWS
                         && column >= 0 && column < DEFAULT_COLUMNS) {
