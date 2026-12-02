@@ -36,7 +36,7 @@ public class Game {
 
     private void humanTurn() {
         System.out.print("Te következel\n");
-        System.out.print("Jármű azonosító (sor, oszlop): ");
+        System.out.print("Jármű azonosító: ");
         String id = input.nextLine();
 
         System.out.print("Lépések száma: ");
