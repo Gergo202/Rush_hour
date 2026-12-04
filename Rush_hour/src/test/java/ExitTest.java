@@ -38,7 +38,7 @@ public class ExitTest {
     void horizontalDetectedOutsideTest() {
         Vehicle vehicle = new Vehicle("A", 2, 12, 2, true, "A");
 
-        Exit exit = new Exit(new Vehicle[]{vehicle}, 6, 12);
+        Exit exit = new Exit(new Vehicle[]{vehicle}, 2, 1);
 
         assertTrue(exit.hasExited(vehicle, 0, 1));
         assertTrue(exit.hasWon(vehicle));
